@@ -1,0 +1,121 @@
+const defaultProducts = [
+  // Electronics
+  {
+    name: 'Aura Noise-Cancelling Headphones v5',
+    price: 14999,
+    category: 'Electronics',
+    imageUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60',
+    stock: 15,
+    description: 'Immerse yourself in pure sound with the Aura Wireless Noise-Cancelling Headphones. Engineered with advanced hybrid ANC technology, 40 hours of battery life, and plush ergonomic memory foam ear cups for ultimate comfort.',
+  },
+  {
+    name: 'Apex Chronograph Smartwatch',
+    price: 5999,
+    category: 'Electronics',
+    imageUrl: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60',
+    stock: 8,
+    description: 'The Apex Chronograph Smartwatch combines classic timepiece aesthetics with next-generation fitness tracking. Monitor your heart rate, sleep quality, and workouts in high definition.',
+  },
+  {
+    name: 'Lumix Retro Mirrorless Camera',
+    price: 68999,
+    category: 'Electronics',
+    imageUrl: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&auto=format&fit=crop&q=60',
+    stock: 4,
+    description: 'Retro styling meets state-of-the-art imaging technology. Featuring a 24.2 MP sensor, dual image stabilization, and 4K recording capabilities, this is a premium tool for creators.',
+  },
+  {
+    name: 'Iris Ultra Smartphone 5G',
+    price: 49999,
+    category: 'Electronics',
+    imageUrl: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=60',
+    stock: 12,
+    description: 'Experience blazing fast speeds with the Iris Ultra 5G. Capturing brilliant cinematic video with its 108MP main camera, powered by the flagship Snapdragon processor and dynamic OLED display.',
+  },
+  // Fashion
+  {
+    name: 'Velo Pro Running Sneakers',
+    price: 3499,
+    category: 'Fashion',
+    imageUrl: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop&q=60',
+    stock: 25,
+    description: 'Step into ultra-responsive cushioning with Velo Pro Sneakers. Designed for elite athletes and daily runners, they feature a lightweight breathable knit upper and shock-absorbing soles.',
+  },
+  {
+    name: 'Heritage Leather Backpack',
+    price: 4500,
+    category: 'Fashion',
+    imageUrl: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&auto=format&fit=crop&q=60',
+    stock: 10,
+    description: 'Crafted from premium full-grain leather, this classic backpack blends functional design with classic style. Features a padded laptop compartment and antique brass buckles.',
+  },
+  {
+    name: 'Classic Denim Trucker Jacket',
+    price: 2499,
+    category: 'Fashion',
+    imageUrl: 'https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500&auto=format&fit=crop&q=60',
+    stock: 18,
+    description: 'An iconic denim jacket made of 100% durable cotton denim. Relaxed fit, standard collar, button closure, and dual chest pockets. A timeless wardrobe staple.',
+  },
+  // Home & Kitchen
+  {
+    name: 'Barista Grind Espresso Maker',
+    price: 18999,
+    category: 'Home & Kitchen',
+    imageUrl: 'https://images.unsplash.com/photo-1517256064527-09c53b2d0bc6?w=500&auto=format&fit=crop&q=60',
+    stock: 6,
+    description: 'Bring the third-wave specialty coffee shop experience home. Features a built-in conical burr grinder, digital PID temperature control, and a commercial-grade steam wand.',
+  },
+  {
+    name: 'AeroSmart HEPA Air Purifier',
+    price: 8999,
+    category: 'Home & Kitchen',
+    imageUrl: 'https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=500&auto=format&fit=crop&q=60',
+    stock: 14,
+    description: 'Breathe cleaner air in minutes. Designed with a medical-grade H13 True HEPA filter that captures 99.97% of airborne particles, smoke, dust, pollen, and pet dander.',
+  },
+  {
+    name: 'Modern Ambient Smart Lamp',
+    price: 2999,
+    category: 'Home & Kitchen',
+    imageUrl: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500&auto=format&fit=crop&q=60',
+    stock: 20,
+    description: 'Set the perfect mood for reading, relaxing, or working. Fully compatible with Alexa and Google Home, offering 16 million colors and customizable dynamic light patterns.',
+  },
+  // Sports & Outdoors
+  {
+    name: 'HydroGuard Insulated Water Bottle',
+    price: 1299,
+    category: 'Sports & Outdoors',
+    imageUrl: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&auto=format&fit=crop&q=60',
+    stock: 45,
+    description: 'Keep your drinks cold for 24 hours or hot for 12. Constructed with double-walled food-grade 18/8 stainless steel and finished with a durable, sweat-free powder coat.',
+  },
+  {
+    name: 'EcoFlex Non-Slip Yoga Mat',
+    price: 1799,
+    category: 'Sports & Outdoors',
+    imageUrl: 'https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?w=500&auto=format&fit=crop&q=60',
+    stock: 30,
+    description: 'A premium, eco-friendly TPE yoga mat providing superb traction, optimal cushioning, and alignment guidelines. 6mm thick, lightweight, and completely non-toxic.',
+  },
+  // Books
+  {
+    name: 'Eloquent JavaScript (3rd Edition)',
+    price: 999,
+    category: 'Books',
+    imageUrl: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500&auto=format&fit=crop&q=60',
+    stock: 22,
+    description: 'A deep-dive book into JavaScript, writing clean code, and building applications. A must-read for any developer looking to master modern JS.',
+  },
+  {
+    name: 'Designing Data-Intensive Applications',
+    price: 1899,
+    category: 'Books',
+    imageUrl: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500&auto=format&fit=crop&q=60',
+    stock: 15,
+    description: 'The definitive guide to understanding the principles, algorithms, and trade-offs of building scalable, reliable, and maintainable systems.',
+  },
+];
+
+module.exports = defaultProducts;
